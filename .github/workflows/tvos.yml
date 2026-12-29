@@ -91,7 +91,7 @@ jobs:
           ls -lh out
           unzip -l "out/XiTV-tvOS-$VERSION.ipa" | head -12
 
-      - name: Apple TV simulator: install, launch, screenshot
+      - name: 'Apple TV simulator: install, launch, screenshot'
         continue-on-error: true
         run: |
           set -x
